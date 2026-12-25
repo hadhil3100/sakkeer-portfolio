@@ -1,8 +1,10 @@
-# Sakkeer Kalodi — Premium Electrical Engineering Portfolio
+# Sakkeer Kalodi Portfolio
 
-A luxury, futuristic personal portfolio website built for **Sakkeer Kalodi, an Electrical Engineer working in the United Arab Emirates (UAE)**.
+**Live Website:** [https://hadhil3100.github.io/sakkeer-portfolio/](https://hadhil3100.github.io/sakkeer-portfolio/)
 
-Designed with high-voltage aesthetics, combining the visual craftsmanship of Apple, Awwwards-winning creative layouts, and interactive 3D WebGL motion engineering.
+Official personal portfolio website of **Sakkeer Kalodi** (also searched as **Sakeer Kalodi**), **Vertiv UPS Testing and Commissioning Engineer at MDS Site and Power, Abu Dhabi, UAE**.
+
+Designed with a clean light theme, interactive 3D WebGL power systems, and direct email contact.
 
 ---
 
