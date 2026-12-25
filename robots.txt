@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hadhil3100.github.io/sakkeer-portfolio/sitemap.xml
